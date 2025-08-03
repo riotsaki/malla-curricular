@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Malla Curricular Interactiva</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Malla Curricular</h1>
+  <div class="semestres">
+    <div class="semestre" onclick="toggleCursos(this)">
+      <h2>1er Semestre</h2>
+      <ul class="cursos">
+        <li>Matemática Básica</li>
+        <li>Comunicación</li>
+        <li>Introducción a la Universidad</li>
+      </ul>
+    </div>
+    <div class="semestre" onclick="toggleCursos(this)">
+      <h2>2do Semestre</h2>
+      <ul class="cursos">
+        <li>Estadística</li>
+        <li>Psicología General</li>
+        <li>Filosofía</li>
+      </ul>
+    </div>
+    <!-- Puedes agregar más semestres aquí -->
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
